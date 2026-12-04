@@ -1,8 +1,8 @@
 const noticeData = {
-    date: "23/09/2026",
+    date: "04/12/2026",
     content: [
-        "Điều chỉnh giao diện trang Đăng nhập",
-        "Video hướng dẫn cho app Trò Chơi Xếp Hình"
+        "Anaglyph Piano cập nhật Version 2",
+        "Tải bài hát và tự động bắt nhịp, tốc độ với tính năng mới"
     ]
 };
 
